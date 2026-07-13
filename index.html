@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H.A Solutions</title>
+
+    <link rel="icon" href="icone.ico">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+           background: linear-gradient(135deg, rgb(255, 255, 255), #545353);
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+            color:white;
+        }
+
+        .overlay{
+            background:rgba(0,0,0,0.7);
+            min-height:100vh;
+        }
+
+        header{
+            background:rgba(0,0,0,0.8);
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:40px;
+            color:gold;
+        }
+
+        nav{
+            background:#222;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+        }
+
+        nav li{
+            margin:15px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        main{
+            padding:40px;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:30px;
+            color:gold;
+        }
+
+        section{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        article{
+            background:white;
+            color:black;
+            width:250px;
+            padding:20px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 0 15px black;
+            transition:0.3s;
+        }
+
+        article:hover{
+            transform:scale(1.05);
+        }
+
+        button{
+            margin-top:15px;
+            padding:10px 20px;
+            background:gold;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        button:hover{
+            background:orange;
+        }
+
+        footer{
+            background:#111;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1>🛒 H.A Solutions </h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="https://www.google.com/">Google</a></li>
+        <li><a href="https://www.youtube.com/">YouTube</a></li>
+        <li><a href="https://github.com/hichardgabryeldsg-sys">Meu GitHub</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<h2>Produtos</h2>
+
+<section>
+
+    <article >
+        <h3>Computador</h3>
+        <p>Computador Gamer de alto desempenho.</p>
+        <button><a href="producto.html">Compra</a></button> 
+    </article>
+
+    <article>
+        <h3>Notebook</h3>
+        <p>Ideal para estudos e trabalho.</p>
+        <button><a href="notebook.html">Comprar</a></button>
+    </article>
+
+    <article>
+        <h3>Mouse Gamer</h3>
+        <p>RGB e alta precisão.</p>
+        <button><a href="mouse.html">Comprar</a></button>
+    </article>
+
+</section>
+
+</main>
+
+<footer>
+    &copy; Loja | Todos os direitos reservados.
+</footer>
+
+</div>
+
+</body>
+</html>

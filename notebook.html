@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notebooks - Minha Loja</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #121212;
+            color: white;
+        }
+
+        header {
+            background: #ff6500;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        main {
+            width: 90%;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .produtos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 300px;
+            background: #1f1f1f;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            text-align: center;
+            margin: 15px;
+            color: #ff6500;
+        }
+
+        .card p {
+            text-align: center;
+            padding: 0 20px 15px;
+        }
+
+        .botao {
+            display: block;
+            margin: 20px;
+            text-align: center;
+            text-decoration: none;
+            background: #ff6500;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .botao:hover {
+            background: #ff8533;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>💻 Notebooks</h1>
+    </header>
+
+    <main>
+
+        <h2>Escolha seu notebook</h2>
+
+        <div class="produtos">
+
+            <div class="card">
+                <h3>Notebook Gamer</h3>
+                <p>Ideal para jogos, streaming e alto desempenho.</p>
+
+                <a class="botao" href="https://www.kabum.com.br/computadores/notebooks" target="_blank">
+                    Comprar na Kabum
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Notebook para Estudos</h3>
+                <p>Perfeito para estudar, trabalhar e navegar na internet.</p>
+
+                <a class="botao" href="https://www.kabum.com.br/computadores/notebooks" target="_blank">
+                    Comprar na Kabum
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Notebook Profissional</h3>
+                <p>Excelente para edição, programação e produtividade.</p>
+
+                <a class="botao" href="https://www.kabum.com.br/computadores/notebooks" target="_blank">
+                    Comprar na Kabum
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 - Todos os direitos reservados.
+    </footer>
+
+</body>
+
+</html>

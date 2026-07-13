@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computadores Montados</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        header {
+            background: #000;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            color: #00ff88;
+            font-size: 40px;
+        }
+
+        main {
+            width: 90%;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .produtos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #222;
+            width: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            text-align: center;
+            margin: 15px;
+            color: #00ff88;
+        }
+
+        .card p {
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .card a {
+            display: block;
+            margin: 20px;
+            padding: 12px;
+            background: #00ff88;
+            color: black;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            background: #00cc6a;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            background: #000;
+            padding: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>🖥️ Computadores Montados</h1>
+    </header>
+
+    <main>
+
+        <h2>Escolha um computador</h2>
+
+        <div class="produtos">
+
+            <div class="card">
+                <h3>PC Gamer</h3>
+                <p>Ideal para jogos em Full HD e tarefas do dia a dia.</p>
+
+                <a href="https://www.pichau.com.br/computadores/pichau-gamer" target="_blank">
+                    Ver na Pichau
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>PC High-End</h3>
+                <p>Máximo desempenho para jogos e criação de conteúdo.</p>
+
+                <a href="https://www.pichau.com.br/computadores/pichau-gamer" target="_blank">
+                    Ver na Pichau
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>PC Office</h3>
+                <p>Perfeito para estudos, trabalho e navegação.</p>
+
+                <a href="https://www.pichau.com.br/computadores/pichau-gamer" target="_blank">
+                    Ver na Pichau
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 - Todos os direitos reservados.
+    </footer>
+
+</body>
+
+</html>
