@@ -1,7 +1,7 @@
 
 
   body {
-    background: linear-gradient(135deg, rgb(255, 255, 255), #545353);
+    background: linear-gradient(135deg, rgb(216, 16, 100), #ba07ce);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -10,7 +10,7 @@
 
 input {
 color: white;
-background-color: rgb(78, 0, 0);
+background-color: rgb(255, 255, 255);
 align-items: center;
 width: 100%;
 padding: .75;
