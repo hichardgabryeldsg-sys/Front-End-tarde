@@ -1,72 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
 
 
-  body {
-    background: linear-gradient(135deg, rgb(216, 16, 100), #ba07ce);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-  }
 
-input {
+
+* {
+
+   margin: 0; 
+  padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Mono", monospace;
+}
+
+body {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+ background: url("./img/img.jpg");
+background-size: cover;
+background-position: center;
+}
+
+.container {
+
+width: 420px;
+background-color: transparent;
+border: 2px solid rgba(255, 255, 255, .2);;
+border-radius: 10px;
 color: white;
-background-color: rgb(255, 255, 255);
-align-items: center;
-width: 100%;
-padding: .75;
-margin: .5 0 2.5em;
-outline: 0;
+padding: 30px 40px;
+box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+backdrop-filter: blur(20px);
 }
 
-button {
-    width: 100%;
-    max-width: 640px;
-    background-color: #000000;
-    font-size: 16px;
-    font-weight: bold;
-    border-radius: 10px;
-    border: none;
-    padding: 15px;
-    cursor: pointer;
-    margin-top: 10px;
-  color: white;
-}
+.container h1 {
 
-form {
-width: 90%;
-min-height: 28.125vh;
-max-width: 35em;
-padding: 1em;
-background-color: #ccc;
-}
-
-fieldset{
-border: none;
-padding: 0;
-margin: 0;
-}
-
-label,input{
-display: block;
-width: 100%;
-box-sizing: border-box;
-
-}
-
-legend{ 
+font-size: 36px;
 text-align: center;
+}
+
+.input-box{
+position: relative;
+width: 100%;
+height: 50px;
+margin: 30px 0;
+}
+
+.input-box input{
+width: 100%;
+height: 100%;
+background-color: transparent;
+border: 2px solid rgba(255, 255, 255, .2);
+border-radius: 40px;
+outline: none;
+font-size: 16px;
+color: #fff;
+padding: 20px 40px 20px 20px;
+}
+
+.input-box input::placeholder{
+color: #fff;
+
 
 }
 
+.input-box i{
+position: absolute;
+right: 20px;
+top: 50%;
+transform: translateY(-50%);
+font-size: 20px;
+}
 
-saida {
- 
-  text-align: center;
+.Lembra-senha{
+display: flex;
+justify-content: space-between;
+margin: -15px 0 15px;
 
 }
 
+.Lembra-senha label input{
+accent-color: #fff;
+margin-right: 5px;
+}
 
-cadastro{
-text-align: right;
+.Lembra-senha a {
+text-decoration: none;
+color: #fff;
+}
 
+.Lembra-senha a:hover{
+text-decoration: underline;
+}
+
+.Login{
+width: 100%;
+height: 50px;
+background-color: #fff;
+border: none;
+border-radius: 40px;
+cursor: pointer;
+font-size: 16px;
+color: #333;
+font-weight: 600;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+margin: 20px;
+}
+
+.Login:hover{
+background-color: transparent;
+border: 2px solid rgba(255, 255, 255, .2);
+color: #fff;
+transition: 0.5;
+}
+
+.registro-link{
+font-size: 14px;
+text-align: center;
+margin: 20px 0 15px;
+}
+
+.registro-link a {
+text-decoration: none;
+color: #fff;
+font-weight: 600;
+}
+
+.registro-link a:hover{
+text-decoration: underline;
 }
