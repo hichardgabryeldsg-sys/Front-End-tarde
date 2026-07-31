@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="css/cadastra.css">
+
+    <title>Cadastro</title>
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <form id="Cadastrar">
+
+            <h1>Criar Conta</h1>
+
+            <div class="input-box">
+                <input type="text" placeholder="Nome Completo">
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="email" placeholder="E-mail">
+                <i class='bx bxs-envelope'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Senha">
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Confirmar Senha">
+                <i class='bx bxs-lock'></i>
+            </div>
+
+            <button  type="submit" class="btn">
+                Cadastrar
+            </button>
+
+            <div class="links">
+                <p>Já possui conta?
+                    <a href="login.html">Entrar</a>
+                </p>
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+
+<script>
+    document.getElementById("Cadastrar").addEventListener("submit", function(e){
+        e.preventDefault();
+        window.location.href="../login.html"
+    })
+</script>
+
+</html>
